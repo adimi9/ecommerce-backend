@@ -1,0 +1,32 @@
+[
+  {
+    "buyerId": "client123",
+    "products": [
+      {
+        "productId": 2,
+        "shopId": "SHP002",
+        "quantity": 1
+      },
+      {
+        "productId": 3,
+        "shopId": "SHP002",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "buyerId": "buyer001",
+    "products": [
+      {
+        "productId": 4,
+        "shopId": "SHP001",
+        "quantity": 4
+      },
+      {
+        "productId": 3,
+        "shopId": "SHP002",
+        "quantity": 1
+      }
+    ]
+  }
+]
